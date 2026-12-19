@@ -1,0 +1,7 @@
+body{font-family:system-ui,sans-serif;max-width:980px;margin:0 auto;padding:16px;color:#1a2433;background:#f6f8fb}
+nav a{margin-right:14px;color:#1d4e89;font-weight:600}
+.card{background:#fff;border:1px solid #d8e0ec;border-radius:10px;padding:16px;margin:14px 0}
+table{border-collapse:collapse;width:100%}th,td{padding:6px 8px;border-bottom:1px solid #e5eaf2;text-align:left;font-size:14px}
+th{background:#1d4e89;color:#fff}input,select,textarea{padding:6px;margin:4px 0;width:100%;box-sizing:border-box}
+button{background:#1d4e89;color:#fff;border:0;border-radius:6px;padding:9px 16px;cursor:pointer;margin-right:8px}
+.err{color:#b00020;font-weight:600}.good{color:#0a7d3b}.bad{color:#b00020}
