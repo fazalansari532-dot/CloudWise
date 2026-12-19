@@ -1,5 +1,5 @@
 # CloudWise — service-model and cost advisor
-**Name / Roll no:** <YOUR NAME> / <ROLL NO> · **Problem:** 2 CloudWise
+**Name / Roll no:** <FAZALURRAHMAN> / <2500320100494> · **Problem:** 2 CloudWise
 **Summary:** Recommends cloud service and deployment models, compares costs, simulates scaling.
 
 ## System parameters
@@ -26,7 +26,10 @@ Env: `DATABASE_URL` (Neon connection string), `ROLL_NO`.
 - Pages: `/`, `/scenario/{id}`, `/compare`, `/how-we-decide`
 
 ## Links
-Live demo / health / repo / video: <ADD>
+- Live demo: https://cloud-wise-eta.vercel.app
+- Health: https://cloud-wise-eta.vercel.app/health
+- GitHub: https://github.com/fazalansari532-dot/CloudWise
+- Demo video: VIDEO-KA-LINK-YAHAN
 
 ## Declaration
 My own work. AI tools used: <declare, e.g. Claude for initial code scaffolding>.
