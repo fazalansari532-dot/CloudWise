@@ -32,4 +32,4 @@ Env: `DATABASE_URL` (Neon connection string), `ROLL_NO`.
 - Demo video: VIDEO-KA-LINK-YAHAN
 
 ## Declaration
-My own work. AI tools used: <declare, e.g. Claude for initial code scaffolding>.
+My own work. AI tools used: <declare, Claude (Anthropic) for code scaffolding and debugging. I understand and can explain every file.>.
